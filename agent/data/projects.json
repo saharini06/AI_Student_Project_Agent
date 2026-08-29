@@ -1,0 +1,59 @@
+{
+    "tasks": [
+        {
+            "title": "Define problem and objectives",
+            "status": "In Progress",
+            "id": 1,
+            "priority": "High"
+        },
+        {
+            "title": "Identify functional requirements",
+            "status": "Completed",
+            "id": 2,
+            "priority": "High"
+        },
+        {
+            "title": "Select technology stack",
+            "status": "Completed",
+            "id": 3,
+            "priority": "High"
+        },
+        {
+            "title": "Design system architecture",
+            "status": "Completed",
+            "id": 4,
+            "priority": "High"
+        },
+        {
+            "title": "Develop core functionality",
+            "status": "Completed",
+            "id": 5,
+            "priority": "High"
+        },
+        {
+            "title": "Integrate AI components",
+            "status": "Completed",
+            "id": 6,
+            "priority": "Medium"
+        },
+        {
+            "title": "Test the application",
+            "status": "Completed",
+            "id": 7,
+            "priority": "High"
+        },
+        {
+            "title": "Deploy the application",
+            "status": "Completed",
+            "id": 8,
+            "priority": "Medium"
+        },
+        {
+            "title": "Prepare documentation",
+            "status": "Completed",
+            "id": 9,
+            "priority": "Medium"
+        }
+    ],
+    "project_idea": "AI-powered student attendance system"
+}
